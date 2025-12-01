@@ -3,6 +3,7 @@ import data from "../data.json";
 import NumberFlow from '@number-flow/react'
 import TimePickerModal from "./TimePickerModal";
 import TablaParos from "./TablaParos";
+import Tiempos_muertos from "./Tiempos_muertos";
 export default function ElegantProductionForm() {
   const [formData, setFormData] = useState({});
 
@@ -340,6 +341,7 @@ const [showModal, setShowModal] = useState(false);
 
 </div>
 
+<Tiempos_muertos></Tiempos_muertos>
 
         {/* Aviso y Observaciones */}
         <div className="mb-6">

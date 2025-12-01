@@ -1,0 +1,29 @@
+{
+  "Helados": [
+    "Freezer",
+    "T. Enfriamiento",
+    "Etiquetadora",
+    "Selladora",
+    "Codificador",
+    "Equipo CO2",
+    "Envolvedora",
+    "Rayos X",
+    "Otros"
+  ],
+  "Lacteos": [
+    "Pasteurizador",
+    "Tanque de almacenamiento",
+    "Mezcladora",
+    "Empacadora",
+    "Homogeneizadora",
+    "Equipo de enfriamiento",
+    "Bomba de transferencia",
+    "Otros"
+  ],
+  "Tipo_Paros": [
+    "Paro Programado",
+    "Paros Operacionales",
+    "Paros Mecánicos",
+    "Paros Ajenos"
+  ]
+}

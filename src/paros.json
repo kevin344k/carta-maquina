@@ -1,0 +1,39 @@
+{  
+    "Paros_programado": [
+      "Mantenimiento Preventivo",
+      "Limpieza y Sanitización",
+      "Cambio de Producto",
+      "Inspección y Pruebas",
+      "Capacitación del Personal",
+      "Actualización de Software",
+      "Auditorías de Seguridad",
+      "Otros"
+    ],
+    "Paros_Operacionales": [
+      "Falta de Materia Prima",
+      "Falta de Personal",
+      "Problemas Eléctricos",
+      "Fallas en el Suministro de Agua",
+      "Condiciones Ambientales Adversas",
+      "Problemas de Comunicación",
+      "Otros"
+    ],
+    "Paros_Mecanicos": [
+      "Falla en el Motor",
+      "Problemas en la Transmisión",
+      "Fugas de Líquidos",
+      "Desgaste de Componentes",
+      "Fallas en el Sistema Hidráulico",
+      "Problemas en el Sistema de Refrigeración",
+      "Otros"
+    ],
+    "Paros_Ajenos": [
+      "Cortes de Energía Externos",
+      "Interrupciones en el Suministro de Agua",
+      "Desastres Naturales",
+      "Problemas con Proveedores",
+      "Accidentes en la Planta",
+      "Problemas Legales o Regulatorios",
+      "Otros"
+    ]
+  }}
